@@ -1,0 +1,3 @@
+python-arango
+fastapi
+uvicorn
